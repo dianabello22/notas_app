@@ -93,7 +93,7 @@ export default function App() {
               +
             </button>
 
-            <div onClick={(e) => e.stopPropagation()} style={{ position: "relative" }}>
+            <div style={{ position: "relative" }} onClick={(e) => e.stopPropagation()}>
               <div className="avatar" onClick={() => setUserMenuOpen(!userMenuOpen)}>
                 D
               </div>

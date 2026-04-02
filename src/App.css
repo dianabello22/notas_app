@@ -52,12 +52,19 @@ body,
 .app-shell {
   width: 100%;
   max-width: 100%;
-  background: #ffffff;
+  background: transparent;
   box-shadow: none;
-  border-radius: 16px;
-  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 0;
+  border: none;
   padding: 20px;
   margin: 0;
+}
+
+.header {
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  padding: 20px 24px;
 }
 
 
